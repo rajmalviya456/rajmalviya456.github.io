@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Malviya · Apps</title>
+<meta name="description" content="Android apps by Raj Malviya, an independent developer: Fuse Merge, a number-merge puzzle game, and Kistt, an EMI and loan calculator for India.">
+<link rel="icon" href="img/fuse-merge-icon.png">
+<style>
+  :root {
+    --bg: #f7f6fb;
+    --surface: #ffffff;
+    --text: #17151d;
+    --muted: #5d5868;
+    --line: #e4e1ec;
+    --accent: #6c3ce0;
+    --chip: #efeaff;
+    --shadow: 0 1px 2px rgba(20, 16, 40, .06), 0 8px 24px rgba(20, 16, 40, .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0d13;
+      --surface: #17161f;
+      --text: #f2f0f8;
+      --muted: #a7a2b5;
+      --line: #2a2836;
+      --accent: #a98bff;
+      --chip: #251f3a;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 56px 0 24px; }
+  header h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  header p { color: var(--muted); font-size: 1.1rem; max-width: 620px; margin: 0; }
+  nav { display: flex; gap: 20px; padding-top: 20px; font-size: .95rem; }
+  nav a { text-decoration: none; }
+  h2.section { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 40px 0 16px; }
+  .app {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+  .app-head { display: flex; gap: 16px; align-items: center; }
+  .app-head img { width: 72px; height: 72px; border-radius: 18px; flex: none; }
+  .app-head h3 { margin: 0; font-size: 1.4rem; letter-spacing: -0.01em; }
+  .tagline { margin: 2px 0 0; color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .chips li { background: var(--chip); border-radius: 999px; padding: 4px 12px; font-size: .85rem; }
+  .app > p { margin: 16px 0 0; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; margin: 20px -24px 0; padding: 0 24px 4px; scroll-snap-type: x mandatory; }
+  .shots img { height: 360px; width: auto; border-radius: 14px; border: 1px solid var(--line); scroll-snap-align: start; flex: none; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 20px; align-items: center; font-size: .95rem; }
+  .soon { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; color: var(--muted); }
+  .about { display: grid; gap: 16px; }
+  footer { border-top: 1px solid var(--line); margin-top: 48px; padding: 24px 0 48px; color: var(--muted); font-size: .9rem; }
+  @media (max-width: 560px) {
+    .shots img { height: 300px; }
+    .app { padding: 20px; }
+    .shots { margin: 20px -20px 0; padding: 0 20px 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Small, careful apps for Android.</h1>
+    <p>I'm Raj Malviya, an independent developer in India. I make apps that work offline, ask for
+      as little of your data as possible, and stay out of your way.</p>
+    <nav><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <h2 class="section" id="apps">Apps</h2>
+
+  <article class="app" id="fuse-merge">
+    <div class="app-head">
+      <img src="img/fuse-merge-icon.png" alt="Fuse Merge icon">
+      <div>
+        <h3>Fuse Merge</h3>
+        <p class="tagline">Every tile has a fuse. Merge before time runs out!</p>
+      </div>
+    </div>
+    <p>A number-merge puzzle with a spark of urgency. Drag across matching tiles to merge them, and
+      keep the fuses fresh before they burn out and explode. Play Classic, a new Daily Challenge every
+      day, or relax in Zen mode with no fuses at all.</p>
+    <ul class="chips">
+      <li>Puzzle game</li><li>Plays offline</li><li>No account</li><li>Seven tile themes</li><li>Accessible</li>
+    </ul>
+    <div class="shots">
+      <img src="img/fm-01-gameplay.jpg" alt="Fuse Merge gameplay" loading="lazy" width="506" height="900">
+      <img src="img/fm-02-themes-neon.jpg" alt="Fuse Merge in the Neon theme" loading="lazy" width="506" height="900">
+      <img src="img/fm-04-daily.jpg" alt="Fuse Merge Daily Challenge" loading="lazy" width="506" height="900">
+    </div>
+    <div class="links">
+      <span class="soon">Coming soon to Google Play</span>
+      <a href="https://rajmalviya456.github.io/fuse-merge-privacy/">Privacy policy</a>
+    </div>
+  </article>
+
+  <article class="app" id="kistt">
+    <div class="app-head">
+      <img src="img/kistt-icon.png" alt="Kistt icon">
+      <div>
+        <h3>Kistt: EMI &amp; Loan Calculator</h3>
+        <p class="tagline">Work out your EMI, track your loans, pay them off sooner.</p>
+      </div>
+    </div>
+    <p>An EMI and loan calculator made for India. See the full payment schedule, track the loans you
+      already have with EMI reminders, plan prepayments, and use 18 money tools from home-loan tax
+      benefits to SIP and PPF, in English or Hindi.</p>
+    <ul class="chips">
+      <li>Finance</li><li>Lakh and crore</li><li>EMI reminders</li><li>English and Hindi</li><li>18 tools</li>
+    </ul>
+    <div class="shots">
+      <img src="img/k-1_calculator.jpg" alt="Kistt EMI calculator" loading="lazy" width="506" height="900">
+      <img src="img/k-4_my_loans.jpg" alt="Kistt loan tracker" loading="lazy" width="506" height="900">
+      <img src="img/k-3_tools.jpg" alt="Kistt money tools" loading="lazy" width="506" height="900">
+    </div>
+    <div class="links">
+      <span class="soon">Coming soon to Google Play</span>
+      <a href="https://rajmalviya456.github.io/kistt-privacy/">Privacy policy</a>
+    </div>
+  </article>
+
+  <h2 class="section" id="about">About</h2>
+  <div class="app about">
+    <p style="margin:0">Each app is designed, built and supported by one person. Your data stays on your
+      phone wherever possible; where an app uses an outside service (ads, purchases or crash reports),
+      its privacy policy says exactly what is shared and how to turn it off.</p>
+  </div>
+
+  <h2 class="section" id="contact">Contact</h2>
+  <div class="app about">
+    <p style="margin:0">Questions, bug reports or ideas are welcome:
+      <a href="mailto:raj.malviya456@gmail.com">raj.malviya456@gmail.com</a>.
+      Please name the app and your phone model.</p>
+  </div>
+
+  <footer>© 2026 Raj Malviya</footer>
+</div>
+</body>
+</html>
